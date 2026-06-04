@@ -3,6 +3,7 @@ import Connection from "./Mongodb/db.js";
 import Route from "./routes/route.js";
 import bodyParser from "body-parser";
 import cors from "cors";
+import Dotenv from "dotenv";
 Dotenv.config();
 const app = express();
 
