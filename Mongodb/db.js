@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import Dotenv from "dotenv";
+//import Dotenv from "dotenv";
 Dotenv.config();
 
 const URL = process.env.URL;
